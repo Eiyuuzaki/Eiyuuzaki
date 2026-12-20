@@ -31,7 +31,7 @@ Python · Go · JavaScript / React · ADB · NAS / Self-hosted
   <picture>
     <source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Eiyuuzaki/Eiyuuzaki/gitreceipt-data/cards/compact-dark.svg" />
     <source media="(max-width: 540px)" srcset="https://raw.githubusercontent.com/Eiyuuzaki/Eiyuuzaki/gitreceipt-data/cards/compact-light.svg" />
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Eiyuuuzaki/Eiyuuzaki/gitreceipt-data/cards/summary-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Eiyuuzaki/Eiyuuzaki/gitreceipt-data/cards/summary-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Eiyuuzaki/Eiyuuzaki/gitreceipt-data/cards/summary-light.svg" />
     <img alt="GitReceipt external merged PRs summary for Eiyuuzaki" src="https://raw.githubusercontent.com/Eiyuuzaki/Eiyuuzaki/gitreceipt-data/cards/summary-light.svg" />
   </picture>
