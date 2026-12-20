@@ -1,0 +1,647 @@
+{
+  "schema": "https://gitreceipt.dev/snapshot-bundle/v0.2",
+  "format": "snapshot",
+  "generatedAt": "2026-12-20T16:15:23.449Z",
+  "head": {
+    "schema": "https://gitreceipt.dev/envelope/v0.1",
+    "canonicalization": "rfc8785",
+    "bundle": {
+      "mediaType": "application/vnd.dev.sigstore.bundle.v0.3+json",
+      "verificationMaterial": {
+        "certificate": {
+          "rawBytes": "MIIHHzCCBqWgAwIBAgIUIbZjM7IuL/nHJtys5BegZYtwXC4wCgYIKoZIzj0EAwMwNzEVMBMGA1UEChMMc2lnc3RvcmUuZGV2MR4wHAYDVQQDExVzaWdzdG9yZS1pbnRlcm1lZGlhdGUwHhcNMjYxMjIwMTYxNTI4WhcNMjYxMjIwMTYyNTI4WjAAMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEd0z/EGuz3f0iDwwZSzVoUJ0CYpt1wGkeKL7PyakAFOYj9Hmhgt03J+yU494bm1NfAqqrxjC3XtgsaHJWgwa3wKOCBcQwggXAMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEFBQcDAzAfBgNVHSMEGDAWgBTf0+nPViQRlvmo2OkoVaLGLhhkPzB6BgNVHREBAf8EcDBuhmxodHRwczovL2dpdGh1Yi5jb20vZ2l0cmVjZWlwdC9naXRyZWNlaXB0Ly5naXRodWIvd29ya2Zsb3dzL3N5bmMueW1sQGU0YzVlYTVjYjhlMzBmZTc2NDU0MjA4NmVhNzRkYjVkZDczY2U2Y2UwOQYKKwYBBAGDvzABAQQraHR0cHM6Ly90b2tlbi5hY3Rpb25zLmdpdGh1YnVzZXJjb250ZW50LmNvbTASBgorBgEEAYO/MAECBARwdXNoMDYGCisGAQQBg78wAQMEKDA4MWIwZWRjZjNjYWMwMTg4NWM5YWQ5OGY3NTliNGVkMzMyMWNhNTkwHQYKKwYBBAGDvzABBAQPR2l0UmVjZWlwdCBTeW5jMCEGCisGAQQBg78wAQUEE0VpeXV1emFraS9FaXl1dXpha2kwHQYKKwYBBAGDvzABBgQPcmVmcy9oZWFkcy9tYWluMDsGCisGAQQBg78wAQgELQwraHR0cHM6Ly90b2tlbi5hY3Rpb25zLmdpdGh1YnVzZXJjb250ZW50LmNvbTB8BgorBgEEAYO/MAEJBG4MbGh0dHBzOi8vZ2l0aHViLmNvbS9naXRyZWNlaXB0L2dpdHJlY2VpcHQvLmdpdGh1Yi93b3JrZmxvd3Mvc3luYy55bWxAZTRjNWVhNWNiOGUzMGZlNzY0NTQyMDg2ZWE3NGRiNWRkNzNjZTZjZTA4BgorBgEEAYO/MAEKBCoMKGU0YzVlYTVjYjhlMzBmZTc2NDU0MjA4NmVhNzRkYjVkZDczY2U2Y2UwHQYKKwYBBAGDvzABCwQPDA1naXRodWItaG9zdGVkMDYGCisGAQQBg78wAQwEKAwmaHR0cHM6Ly9naXRodWIuY29tL0VpeXV1emFraS9FaXl1dXpha2kwOAYKKwYBBAGDvzABDQQqDCgwODFiMGVkY2YzY2FjMDE4ODVjOWFkOThmNzU5YjRlZDMzMjFjYTU5MB8GCisGAQQBg78wAQ4EEQwPcmVmcy9oZWFkcy9tYWluMBoGCisGAQQBg78wAQ8EDAwKMTUwNDU2NzcyOTAsBgorBgEEAYO/MAEQBB4MHGh0dHBzOi8vZ2l0aHViLmNvbS9FaXl1dXpha2kwGAYKKwYBBAGDvzABEQQKDAg1MTQ5MzAyOTBnBgorBgEEAYO/MAESBFkMV2h0dHBzOi8vZ2l0aHViLmNvbS9FaXl1dXpha2kvRWl5dXV6YWtpLy5naXRodWIvd29ya2Zsb3dzL2dpdHJlY2VpcHQueW1sQHJlZnMvaGVhZHMvbWFpbjA4BgorBgEEAYO/MAETBCoMKDA4MWIwZWRjZjNjYWMwMTg4NWM5YWQ5OGY3NTliNGVkMzMyMWNhNTkwFAYKKwYBBAGDvzABFAQGDARwdXNoMFoGCisGAQQBg78wARUETAxKaHR0cHM6Ly9naXRodWIuY29tL0VpeXV1emFraS9FaXl1dXpha2kvYWN0aW9ucy9ydW5zLzUwNjQ4OTUyODQzL2F0dGVtcHRzLzEwFgYKKwYBBAGDvzABFgQIDAZwdWJsaWMwUAYKKwYBBAGDvzABGARCDEByZXBvOkVpeXV1emFraUA1MTQ5MzAyOS9FaXl1dXpha2lAMTUwNDU2NzcyOTpyZWY6cmVmcy9oZWFkcy9tYWluMIGJBgorBgEEAdZ5AgQCBHsEeQB3AHUA3T0wasbHETJjGR4cmWc3AqJKXrjePK3/h4pygC8p7o4AAAGilDyYUgAABAMARjBEAiA5OrsGZ62E/f9vjDWUJ9VUwvfjTMSPjiTGRjhCs7R7RAIgGvN2drppyToBNo57SDfk/FLr+onH8RuOM3Pl6d/O6v8wCgYIKoZIzj0EAwMDaAAwZQIxAJ2sM0z5eCgQSWnJSo5/hhZN9D/FqZjmfMe4EMYOEGdiRG7xQjONvUzCvKJkzDAHUAIwBPpX2069xrcTMwX5hZgdOctNC6FuIXZiAcCkpv0uoGOVqAsaMALQxBht1k1KPva5"
+        },
+        "tlogEntries": [
+          {
+            "logIndex": "4514039427",
+            "logId": {
+              "keyId": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0="
+            },
+            "kindVersion": {
+              "kind": "dsse",
+              "version": "0.0.1"
+            },
+            "integratedTime": "1797783329",
+            "inclusionPromise": {
+              "signedEntryTimestamp": "MEUCIQDR90Q4pnLNrHqtj2yigBeNJzCPxLlZOLW2Usugty3/bAIgfprx6hvIGux1KZIZwcdp/IOa5fXwePFILoJMqZTT3r4="
+            },
+            "inclusionProof": {
+              "logIndex": "166974641",
+              "rootHash": "dDhp5g0IINxzKuenzEmH30MmayNzdhbn7EPq0ERADpk=",
+              "treeSize": "166974660",
+              "hashes": [
+                "V/yyF23Py9Vpy+qyTd5EyhcsWdLhYWrgJ165Ut+Yq0Y=",
+                "YrigYL8ehGwYvis5LyQ5OCRJ47oTIo4qzMt9XNxQIK0=",
+                "5ZEtUfSuQmdUhe5/TWL2BEDYkC0V/lyn1W+Qmw1MSrc=",
+                "SRoQhwQ0DnFHZ5KsfhadXq92QSFdZBkvDcF7U6bcREk=",
+                "+i/avRzCVrzBfY89wCbXP1tJsXfvEhlJVf1WxAxWKhE=",
+                "hvjIzmPaqoqHjs7flffnJYbhmiJSzw7c1s5Dcx4v0Vk=",
+                "K1PmHGF4jL43foFQRszttY9aELY4Fuxycw0VX/wepts=",
+                "94c+VbTuNanblDSPtFY4rvEZHFfU4m8jBx2sDbvbnY8=",
+                "wr/pbQU3qKhAW/d+a6lPDrPzx620V32tPQ0+9LIIsh4=",
+                "TcAA3LSdHNzKqHnhqkvE+/n+4FY7F4sjMpWr+jsr2JA=",
+                "LbeAzpOX/byH6pJttVCs+DZPrs/UB2LtD+YwS6EIeoI=",
+                "mWxAxi7vXzW+UTcBq34I9bNnBgqT8L/DrRBIBxVydeE=",
+                "NrU0eUtAdWZ2Rd7u31KDyZQgA2UzhWN4rFJoLdihawA=",
+                "qopaVZQ4ryEpbiNEuJ56zp3WLH3xAtLwDAGkkj7G9I8=",
+                "BPfC528q78vBd9mORGvEbsCnCiAoRP1PBhTD4gOkRy0=",
+                "3iP46e4dTOYX8TY56w71R7K6rxunf6lFYsWY9deQlN0=",
+                "I5Le0Ag31qKo6zIgxnQk0C7J1tUe1Rhfqz5g1b15j9I=",
+                "Yk/wAtPquocheOqT8JCiBSXrs801BedqBnJj5gJ99Oc=",
+                "+cQdw8NlCwG4q6756EM0PMGIA5BchXFdpF2ScyUf9Es=",
+                "ZKHphMcJ6pVLak63JHFdYvmO6L2P6tHVXCEq2QXIXaU="
+              ],
+              "checkpoint": {
+                "envelope": "rekor.sigstore.dev - 4550998590437189948\n166974660\ndDhp5g0IINxzKuenzEmH30MmayNzdhbn7EPq0ERADpk=\n\n— rekor.sigstore.dev wNI9ajBGAiEA4d2dXP8MCs2o/hSW6ds1okswTyzx/TPSp8hE4jb5F+4CIQC67w1d7yMHgqDGwZnWssrNrjMhNIYX63cmW83PybBM6Q==\n"
+              }
+            },
+            "canonicalizedBody": "eyJhcGlWZXJzaW9uIjoiMC4wLjEiLCJraW5kIjoiZHNzZSIsInNwZWMiOnsiZW52ZWxvcGVIYXNoIjp7ImFsZ29yaXRobSI6InNoYTI1NiIsInZhbHVlIjoiOGQyYmI1NzJlMWY5YmU2NWM0MzU5M2MwNTg4Y2M0NGZlMDFiYjUwYTEzZDYxZDk4NmI5ZGZhYjgwZjk5YTVjMCJ9LCJwYXlsb2FkSGFzaCI6eyJhbGdvcml0aG0iOiJzaGEyNTYiLCJ2YWx1ZSI6Ijg1YWFjZjM1NDRkMGE5NTA0MzMwOTkyMzk1OGQyMGYxZWZlM2E2ZDhkYzUzNmU0MTQ2NTg5NDgyMjg5NWE3MmIifSwic2lnbmF0dXJlcyI6W3sic2lnbmF0dXJlIjoiTUVZQ0lRQ252dFdHeDBWb1E4N1R0NlF4WmVVb1A0aEIzUERGWHJUMTNiK2N4OXZzemdJaEFJZjFTNzVmSklPWUZ5b0R4Y2NsUGZJeFZSNzlaQ1laMnBtVTlSNVZXWmtxIiwidmVyaWZpZXIiOiJMUzB0TFMxQ1JVZEpUaUJEUlZKVVNVWkpRMEZVUlMwdExTMHRDazFKU1VoSWVrTkRRbkZYWjBGM1NVSkJaMGxWU1dKYWFrMDNTWFZNTDI1SVNuUjVjelZDWldkYVdYUjNXRU0wZDBObldVbExiMXBKZW1vd1JVRjNUWGNLVG5wRlZrMUNUVWRCTVZWRlEyaE5UV015Ykc1ak0xSjJZMjFWZFZwSFZqSk5ValIzU0VGWlJGWlJVVVJGZUZaNllWZGtlbVJIT1hsYVV6RndZbTVTYkFwamJURnNXa2RzYUdSSFZYZElhR05PVFdwWmVFMXFTWGROVkZsNFRsUkpORmRvWTA1TmFsbDRUV3BKZDAxVVdYbE9WRWswVjJwQlFVMUdhM2RGZDFsSUNrdHZXa2w2YWpCRFFWRlpTVXR2V2tsNmFqQkVRVkZqUkZGblFVVmtNSG92UlVkMWVqTm1NR2xFZDNkYVUzcFdiMVZLTUVOWmNIUXhkMGRyWlV0TU4xQUtlV0ZyUVVaUFdXbzVTRzFvWjNRd00wb3JlVlUwT1RSaWJURk9aa0Z4Y1hKNGFrTXpXSFJuYzJGSVNsZG5kMkV6ZDB0UFEwSmpVWGRuWjFoQlRVRTBSd3BCTVZWa1JIZEZRaTkzVVVWQmQwbElaMFJCVkVKblRsWklVMVZGUkVSQlMwSm5aM0pDWjBWR1FsRmpSRUY2UVdaQ1owNVdTRk5OUlVkRVFWZG5RbFJtQ2pBcmJsQldhVkZTYkhadGJ6SlBhMjlXWVV4SFRHaG9hMUI2UWpaQ1owNVdTRkpGUWtGbU9FVmpSRUoxYUcxNGIyUklVbmRqZW05MlRESmtjR1JIYURFS1dXazFhbUl5TUhaYU1td3dZMjFXYWxwWGJIZGtRemx1WVZoU2VWcFhUbXhoV0VJd1RIazFibUZZVW05a1YwbDJaREk1ZVdFeVduTmlNMlI2VEROT05RcGliVTExWlZjeGMxRkhWVEJaZWxac1dWUldhbGxxYUd4TmVrSnRXbFJqTWs1RVZUQk5ha0UwVG0xV2FFNTZVbXRaYWxacldrUmplbGt5VlRKWk1sVjNDazlSV1V0TGQxbENRa0ZIUkhaNlFVSkJVVkZ5WVVoU01HTklUVFpNZVRrd1lqSjBiR0pwTldoWk0xSndZakkxZWt4dFpIQmtSMmd4V1c1V2VscFlTbW9LWWpJMU1GcFhOVEJNYlU1MllsUkJVMEpuYjNKQ1owVkZRVmxQTDAxQlJVTkNRVkozWkZoT2IwMUVXVWREYVhOSFFWRlJRbWMzT0hkQlVVMUZTMFJCTkFwTlYwbDNXbGRTYWxwcVRtcFpWMDEzVFZSbk5FNVhUVFZaVjFFMVQwZFpNMDVVYkdsT1IxWnJUWHBOZVUxWFRtaE9WR3QzU0ZGWlMwdDNXVUpDUVVkRUNuWjZRVUpDUVZGUVVqSnNNRlZ0Vm1wYVYyeDNaRU5DVkdWWE5XcE5RMFZIUTJselIwRlJVVUpuTnpoM1FWRlZSVVV3Vm5CbFdGWXhaVzFHY21GVE9VWUtZVmhzTVdSWWNHaGhNbXQzU0ZGWlMwdDNXVUpDUVVkRWRucEJRa0puVVZCamJWWnRZM2s1YjFwWFJtdGplVGwwV1Zkc2RVMUVjMGREYVhOSFFWRlJRZ3BuTnpoM1FWRm5SVXhSZDNKaFNGSXdZMGhOTmt4NU9UQmlNblJzWW1rMWFGa3pVbkJpTWpWNlRHMWtjR1JIYURGWmJsWjZXbGhLYW1JeU5UQmFWelV3Q2t4dFRuWmlWRUk0UW1kdmNrSm5SVVZCV1U4dlRVRkZTa0pITkUxaVIyZ3daRWhDZWs5cE9IWmFNbXd3WVVoV2FVeHRUblppVXpsdVlWaFNlVnBYVG13S1lWaENNRXd5WkhCa1NFcHNXVEpXY0dOSVVYWk1iV1J3WkVkb01WbHBPVE5pTTBweVdtMTRkbVF6VFhaak0yeDFXWGsxTldKWGVFRmFWRkpxVGxkV2FBcE9WMDVwVDBkVmVrMUhXbXhPZWxrd1RsUlJlVTFFWnpKYVYwVXpUa2RTYVU1WFVtdE9lazVxV2xSYWFscFVRVFJDWjI5eVFtZEZSVUZaVHk5TlFVVkxDa0pEYjAxTFIxVXdXWHBXYkZsVVZtcFphbWhzVFhwQ2JWcFVZekpPUkZVd1RXcEJORTV0Vm1oT2VsSnJXV3BXYTFwRVkzcFpNbFV5V1RKVmQwaFJXVXNLUzNkWlFrSkJSMFIyZWtGQ1EzZFJVRVJCTVc1aFdGSnZaRmRKZEdGSE9YcGtSMVpyVFVSWlIwTnBjMGRCVVZGQ1p6YzRkMEZSZDBWTFFYZHRZVWhTTUFwalNFMDJUSGs1Ym1GWVVtOWtWMGwxV1RJNWRFd3dWbkJsV0ZZeFpXMUdjbUZUT1VaaFdHd3haRmh3YUdFeWEzZFBRVmxMUzNkWlFrSkJSMFIyZWtGQ0NrUlJVWEZFUTJkM1QwUkdhVTFIVm10Wk1sbDZXVEpHYWsxRVJUUlBSRlpxVDFkR2EwOVVhRzFPZWxVMVdXcFNiRnBFVFhwTmFrWnFXVlJWTlUxQ09FY0tRMmx6UjBGUlVVSm5OemgzUVZFMFJVVlJkMUJqYlZadFkzazViMXBYUm10amVUbDBXVmRzZFUxQ2IwZERhWE5IUVZGUlFtYzNPSGRCVVRoRlJFRjNTd3BOVkZWM1RrUlZNazU2WTNsUFZFRnpRbWR2Y2tKblJVVkJXVTh2VFVGRlVVSkNORTFJUjJnd1pFaENlazlwT0haYU1td3dZVWhXYVV4dFRuWmlVemxHQ21GWWJERmtXSEJvWVRKcmQwZEJXVXRMZDFsQ1FrRkhSSFo2UVVKRlVWRkxSRUZuTVUxVVVUVk5la0Y1VDFSQ2JrSm5iM0pDWjBWRlFWbFBMMDFCUlZNS1FrWnJUVll5YURCa1NFSjZUMms0ZGxveWJEQmhTRlpwVEcxT2RtSlRPVVpoV0d3eFpGaHdhR0V5YTNaU1YydzFaRmhXTmxsWGRIQk1lVFZ1WVZoU2J3cGtWMGwyWkRJNWVXRXlXbk5pTTJSNlRESmtjR1JJU214Wk1sWndZMGhSZFdWWE1YTlJTRXBzV201TmRtRkhWbWhhU0UxMllsZEdjR0pxUVRSQ1oyOXlDa0puUlVWQldVOHZUVUZGVkVKRGIwMUxSRUUwVFZkSmQxcFhVbXBhYWs1cVdWZE5kMDFVWnpST1YwMDFXVmRSTlU5SFdUTk9WR3hwVGtkV2EwMTZUWGtLVFZkT2FFNVVhM2RHUVZsTFMzZFpRa0pCUjBSMmVrRkNSa0ZSUjBSQlVuZGtXRTV2VFVadlIwTnBjMGRCVVZGQ1p6YzRkMEZTVlVWVVFYaExZVWhTTUFwalNFMDJUSGs1Ym1GWVVtOWtWMGwxV1RJNWRFd3dWbkJsV0ZZeFpXMUdjbUZUT1VaaFdHd3haRmh3YUdFeWEzWlpWMDR3WVZjNWRXTjVPWGxrVnpWNkNreDZWWGRPYWxFMFQxUlZlVTlFVVhwTU1rWXdaRWRXZEdOSVVucE1la1YzUm1kWlMwdDNXVUpDUVVkRWRucEJRa1puVVVsRVFWcDNaRmRLYzJGWFRYY0tWVUZaUzB0M1dVSkNRVWRFZG5wQlFrZEJVa05FUlVKNVdsaENkazlyVm5CbFdGWXhaVzFHY21GVlFURk5WRkUxVFhwQmVVOVRPVVpoV0d3eFpGaHdhQXBoTW14QlRWUlZkMDVFVlRKT2VtTjVUMVJ3ZVZwWFdUWmpiVlp0WTNrNWIxcFhSbXRqZVRsMFdWZHNkVTFKUjBwQ1oyOXlRbWRGUlVGa1dqVkJaMUZEQ2tKSWMwVmxVVUl6UVVoVlFUTlVNSGRoYzJKSVJWUktha2RTTkdOdFYyTXpRWEZLUzFoeWFtVlFTek12YURSd2VXZERPSEEzYnpSQlFVRkhhV3hFZVZrS1ZXZEJRVUpCVFVGU2FrSkZRV2xCTlU5eWMwZGFOakpGTDJZNWRtcEVWMVZLT1ZaVmQzWm1hbFJOVTFCcWFWUkhVbXBvUTNNM1VqZFNRVWxuUjNaT01ncGtjbkJ3ZVZSdlFrNXZOVGRUUkdackwwWk1jaXR2YmtnNFVuVlBUVE5RYkRaa0wwODJkamgzUTJkWlNVdHZXa2w2YWpCRlFYZE5SR0ZCUVhkYVVVbDRDa0ZLTW5OTk1IbzFaVU5uVVZOWGJrcFRielV2YUdoYVRqbEVMMFp4V21wdFprMWxORVZOV1U5RlIyUnBVa2MzZUZGcVQwNTJWWHBEZGt0S2EzcEVRVWdLVlVGSmQwSlFjRmd5TURZNWVISmpWRTEzV0RWb1dtZGtUMk4wVGtNMlJuVkpXRnBwUVdORGEzQjJNSFZ2UjA5V2NVRnpZVTFCVEZGNFFtaDBNV3N4U3dwUWRtRTFDaTB0TFMwdFJVNUVJRU5GVWxSSlJrbERRVlJGTFMwdExTMEsifV19fQ=="
+          }
+        ],
+        "timestampVerificationData": {
+          "rfc3161Timestamps": [
+            {
+              "signedTimestamp": "MIICyjADAgEAMIICwQYJKoZIhvcNAQcCoIICsjCCAq4CAQMxDTALBglghkgBZQMEAgEwgbcGCyqGSIb3DQEJEAEEoIGnBIGkMIGhAgEBBgkrBgEEAYO/MAIwMTANBglghkgBZQMEAgEFAAQgRANNDhb0OmW/5rygiGYZF35wPUh3AHv2pb2FPz+8CXsCFHZFlc5B5+KWZx4aSs7P6uQrt4Z4GA8yMDI2MTIyMDE2MTUyOFowAwIBAaAypDAwLjEVMBMGA1UEChMMc2lnc3RvcmUuZGV2MRUwEwYDVQQDEwxzaWdzdG9yZS10c2GgADGCAdwwggHYAgEBMFEwOTEVMBMGA1UEChMMc2lnc3RvcmUuZGV2MSAwHgYDVQQDExdzaWdzdG9yZS10c2Etc2VsZnNpZ25lZAIUOhNULwyQYe68wUMvy4qOiyojiwwwCwYJYIZIAWUDBAIBoIH8MBoGCSqGSIb3DQEJAzENBgsqhkiG9w0BCRABBDAcBgkqhkiG9w0BCQUxDxcNMjYxMjIwMTYxNTI4WjAvBgkqhkiG9w0BCQQxIgQgoIpD4qVwxXp60JyzftKFgfTSAtGs7zAt7frO5mO/wf8wgY4GCyqGSIb3DQEJEAIvMX8wfTB7MHkEIIX5J7wHq2LKw7RDVsEO/IGyxog/2nq55thw2dE6zQW3MFUwPaQ7MDkxFTATBgNVBAoTDHNpZ3N0b3JlLmRldjEgMB4GA1UEAxMXc2lnc3RvcmUtdHNhLXNlbGZzaWduZWQCFDoTVC8MkGHuvMFDL8uKjosqI4sMMAoGCCqGSM49BAMCBGgwZgIxAMAGisO9ryrDSbcZ4UtlW0EIYPyHIKJC1fRbnsWyFJMaUB0DYfaecMknWFLGMgRQYAIxANukpr1XR+BxVS8qpz3T3vKNmIIqg8jp/5p0h0gkvtwCwJMgF8qHTclEDlfY+JEGLQ=="
+            }
+          ]
+        }
+      },
+      "dsseEnvelope": {
+        "payload": "eyJfdHlwZSI6Imh0dHBzOi8vaW4tdG90by5pby9TdGF0ZW1lbnQvdjEiLCJwcmVkaWNhdGUiOnsiY29udHJpYnV0b3JVc2VySWQiOjUxNDkzMDI5LCJnZW5lcmF0ZWRBdCI6IjIwMjYtMTItMjBUMTY6MTU6MjMuNDQ5WiIsImhlYWRTZXEiOjEsImluZGV4U2hhMjU2IjoiNGRjMGRjMzUzMTUzNDFlNDU3MjEwOGZhYmNmZjlmOGIwZTI1YzY4NzhlZDA2ZWJiYjQ1NWZkOWI5MTVjMWMyNyIsIm1hbmlmZXN0U2hhMjU2IjoiOTlmMGRiNmZkZTVmN2RlYTNmYmFjN2NmNTk5ZTRmNTk2OGUwMzg1NDdmMjY1ZTQ2ZDkzZDAwNzBhZTQ0ODU4MyIsInByZXZIZWFkRGlnZXN0IjpudWxsLCJyZWNvcmRDb3VudCI6NCwicmVjb3Jkc01lcmtsZVJvb3QiOiI0ZDUzYTcwNmRmOTdlNTVmZTBmMmI0ODE2OTYwNjViYzBiNzM4YWY1MzlhMzhjZTAyMjhlZjEwNmUzZjg1NzNjIiwidG9tYnN0b25lc1NoYTI1NiI6IjRmNTNjZGExOGMyYmFhMGMwMzU0YmI1ZjlhM2VjYmU1ZWQxMmFiNGQ4ZTExYmE4NzNjMmYxMTE2MTIwMmI5NDUifSwicHJlZGljYXRlVHlwZSI6Imh0dHBzOi8vZ2l0cmVjZWlwdC5kZXYvc2NoZW1hcy9sZWRnZXItaGVhZC92MC4xIiwic3ViamVjdCI6W3siZGlnZXN0Ijp7InNoYTI1NiI6IjRkNTNhNzA2ZGY5N2U1NWZlMGYyYjQ4MTY5NjA2NWJjMGI3MzhhZjUzOWEzOGNlMDIyOGVmMTA2ZTNmODU3M2MifSwibmFtZSI6ImdpdHJlY2VpcHQ6bGVkZ2VyOjUxNDkzMDI5In1dfQ==",
+        "payloadType": "application/vnd.in-toto+json",
+        "signatures": [
+          {
+            "sig": "MEYCIQCnvtWGx0VoQ87Tt6QxZeUoP4hB3PDFXrT13b+cx9vszgIhAIf1S75fJIOYFyoDxcclPfIxVR79ZCYZ2pmU9R5VWZkq"
+          }
+        ]
+      }
+    },
+    "extraSignatures": [],
+    "temporalAnchors": []
+  },
+  "manifest": {
+    "schema": "https://gitreceipt.dev/manifest/v0.1",
+    "generatedAt": "2026-12-20T16:15:23.449Z",
+    "attestationMode": "p1-attested",
+    "contributor": {
+      "userId": 51493029,
+      "login": "Eiyuuzaki"
+    },
+    "syncState": {
+      "backfillCompleted": true,
+      "backfillCursorYear": null,
+      "backfillProgress": {
+        "discovered": 4,
+        "processed": 4
+      },
+      "lastIncrementalCursor": "2026-12-20T16:15:23.449Z",
+      "lastHeartbeatAt": "2026-12-20T16:15:23.449Z",
+      "lastProbeAt": null
+    },
+    "stats": {
+      "totalExternalMergedPRs": 4,
+      "attestedMergedPRs": 4,
+      "retainedUnverifiedCount": 0,
+      "uniqueExternalRepos": 1,
+      "anchoredRecords": 0,
+      "pendingAnchorRecords": 0,
+      "upstreamAliveRepos": 1,
+      "upstreamArchivedRepos": 0,
+      "upstreamGoneRepos": 0,
+      "latestConfirmedBitcoinBlock": null
+    },
+    "displayFilters": {
+      "theme": "receipt",
+      "minStars": 0,
+      "topRepos": 5,
+      "excludeSelfMerged": true,
+      "blacklistedRepoIds": [],
+      "showStats": false,
+      "shownCount": 4,
+      "collectedCount": 4,
+      "attestedCount": 4
+    },
+    "policyVersion": "2026.12"
+  },
+  "index": [
+    {
+      "recordId": "PR_kwDOVnTDvc8AAAABWj06yw",
+      "repoFullName": "nearaura/OnmyojiAutoScript",
+      "repoId": 1450492861,
+      "repoCreatedAt": "2026-11-08T17:16:03Z",
+      "isFork": false,
+      "starsAtCapture": 739,
+      "primaryLanguage": "Python",
+      "prNumber": 88,
+      "title": "fix: ADB 服务拒绝连接时自动启动",
+      "state": "MERGED",
+      "createdAt": "2026-12-13T19:41:05Z",
+      "mergedAt": "2026-12-14T15:56:34Z",
+      "additions": 17,
+      "deletions": 0,
+      "authorAssociation": "NONE",
+      "selfMerged": false,
+      "attested": true,
+      "anchorStatus": "none",
+      "bitcoinBlockHeight": null,
+      "hasWebFlowReceipt": false,
+      "upstreamStatus": "alive",
+      "upstreamDetail": "ok",
+      "recordPath": "ledger/records/PR_kwDOVnTDvc8AAAABWj06yw.json"
+    },
+    {
+      "recordId": "PR_kwDOVnTDvc8AAAABWkubXQ",
+      "repoFullName": "nearaura/OnmyojiAutoScript",
+      "repoId": 1450492861,
+      "repoCreatedAt": "2026-11-08T17:16:03Z",
+      "isFork": false,
+      "starsAtCapture": 739,
+      "primaryLanguage": "Python",
+      "prNumber": 89,
+      "title": "fix(server): 严格校验脚本参数",
+      "state": "MERGED",
+      "createdAt": "2026-12-13T21:15:52Z",
+      "mergedAt": "2026-12-14T15:57:43Z",
+      "additions": 20,
+      "deletions": 9,
+      "authorAssociation": "NONE",
+      "selfMerged": false,
+      "attested": true,
+      "anchorStatus": "none",
+      "bitcoinBlockHeight": null,
+      "hasWebFlowReceipt": false,
+      "upstreamStatus": "alive",
+      "upstreamDetail": "ok",
+      "recordPath": "ledger/records/PR_kwDOVnTDvc8AAAABWkubXQ.json"
+    },
+    {
+      "recordId": "PR_kwDOVnTDvc8AAAABWkvqBA",
+      "repoFullName": "nearaura/OnmyojiAutoScript",
+      "repoId": 1450492861,
+      "repoCreatedAt": "2026-11-08T17:16:03Z",
+      "isFork": false,
+      "starsAtCapture": 739,
+      "primaryLanguage": "Python",
+      "prNumber": 90,
+      "title": "fix(config): 兼容 Pydantic v2 枚举 schema",
+      "state": "MERGED",
+      "createdAt": "2026-12-13T21:17:57Z",
+      "mergedAt": "2026-12-14T17:11:22Z",
+      "additions": 5,
+      "deletions": 3,
+      "authorAssociation": "NONE",
+      "selfMerged": false,
+      "attested": true,
+      "anchorStatus": "none",
+      "bitcoinBlockHeight": null,
+      "hasWebFlowReceipt": false,
+      "upstreamStatus": "alive",
+      "upstreamDetail": "ok",
+      "recordPath": "ledger/records/PR_kwDOVnTDvc8AAAABWkvqBA.json"
+    },
+    {
+      "recordId": "PR_kwDOVnTDvc8AAAABWkxE_Q",
+      "repoFullName": "nearaura/OnmyojiAutoScript",
+      "repoId": 1450492861,
+      "repoCreatedAt": "2026-11-08T17:16:03Z",
+      "isFork": false,
+      "starsAtCapture": 739,
+      "primaryLanguage": "Python",
+      "prNumber": 91,
+      "title": "fix(script): 统一子进程日志为 UTF-8",
+      "state": "MERGED",
+      "createdAt": "2026-12-13T21:20:20Z",
+      "mergedAt": "2026-12-14T17:12:23Z",
+      "additions": 12,
+      "deletions": 0,
+      "authorAssociation": "NONE",
+      "selfMerged": false,
+      "attested": true,
+      "anchorStatus": "none",
+      "bitcoinBlockHeight": null,
+      "hasWebFlowReceipt": false,
+      "upstreamStatus": "alive",
+      "upstreamDetail": "ok",
+      "recordPath": "ledger/records/PR_kwDOVnTDvc8AAAABWkxE_Q.json"
+    }
+  ],
+  "leaves": {
+    "schema": "https://gitreceipt.dev/leaves/v0.1",
+    "hashAlgorithm": "sha256",
+    "leaves": [
+      {
+        "recordId": "PR_kwDOVnTDvc8AAAABWj06yw",
+        "leafDigest": "61e9fdb8e2a90a64e9de602c907957fae4691f8e923ccd6cc4b56922150ca2d8"
+      },
+      {
+        "recordId": "PR_kwDOVnTDvc8AAAABWkubXQ",
+        "leafDigest": "2fa259c1440c7e3ab622d425a281242eac6b401440f1a1a962d45cfb86b28829"
+      },
+      {
+        "recordId": "PR_kwDOVnTDvc8AAAABWkvqBA",
+        "leafDigest": "41a023a6d2ab15cc8078daf13ab1aa5ccf88419a00ec61fd3a6c361e24f27fbd"
+      },
+      {
+        "recordId": "PR_kwDOVnTDvc8AAAABWkxE_Q",
+        "leafDigest": "658757d7a2937508cb97e77b1ca6b47eb72c51c6cac91b9687f7d5c5594f79d2"
+      }
+    ]
+  },
+  "tombstones": [],
+  "records": [
+    {
+      "schema": "https://gitreceipt.dev/envelope/v0.1",
+      "recordId": "PR_kwDOVnTDvc8AAAABWj06yw",
+      "revision": 1,
+      "canonicalization": "rfc8785",
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "github:pr:PR_kwDOVnTDvc8AAAABWj06yw",
+            "digest": {
+              "sha256": "2f3253786e6db4ec6f20475c981463ffd6eef826904e2e5b174b47bbd59f8c09",
+              "sha384": "d9ce847850c04e34d81faaed9f16dea264196de34eeb6e6b985cd8cf4e8e18792da8b3e0ab9432d4dbb33a8d42baaef6",
+              "sha3_256": "7f9642d258d75c2e3dc9859cb301a38ead6f8e14d7ba2c1feb16e9f2f60cfa1c"
+            }
+          }
+        ],
+        "predicateType": "https://gitreceipt.dev/schemas/github-pr/v0.1",
+        "predicate": {
+          "capturedAt": "2026-12-20T16:15:23.449Z",
+          "captureMode": "backfill",
+          "collector": {
+            "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+            "workflowSha": "e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+            "apiOrigin": "https://api.github.com"
+          },
+          "contributor": {
+            "platform": "github",
+            "userId": 51493029,
+            "loginAtCapture": "Eiyuuzaki",
+            "accountType": "User"
+          },
+          "repository": {
+            "repoId": 1450492861,
+            "nodeId": "R_kgDOVnTDvQ",
+            "fullNameAtCapture": "nearaura/OnmyojiAutoScript",
+            "ownerId": 354159242,
+            "ownerType": "Organization",
+            "isExternal": true,
+            "isFork": false,
+            "createdAt": "2026-11-08T17:16:03Z",
+            "starsAtCapture": 739,
+            "primaryLanguage": "Python",
+            "licenseSpdx": "GPL-3.0"
+          },
+          "pullRequest": {
+            "nodeId": "PR_kwDOVnTDvc8AAAABWj06yw",
+            "number": 88,
+            "title": "fix: ADB 服务拒绝连接时自动启动",
+            "state": "MERGED",
+            "createdAt": "2026-12-13T19:41:05Z",
+            "mergedAt": "2026-12-14T15:56:34Z",
+            "closedAt": "2026-12-14T15:56:34Z",
+            "baseRefName": "dev",
+            "headCommitSha": "4f4e820407c4e5e167d591f7750304a439cefa98",
+            "mergeCommitSha": "e3f79e12b62f815d0225f30abaf94337c05f6e87",
+            "gitObjects": {
+              "mergeCommitTreeSha": "19cdcea3ddd700a3cdbdaac3caf280cd7d469588",
+              "mergeCommitParentShas": [
+                "ba9fb8d4fb0affa7c91e8e69774060a0d642b9e7",
+                "4f4e820407c4e5e167d591f7750304a439cefa98"
+              ]
+            },
+            "mergedBy": {
+              "userId": 125455661,
+              "loginAtCapture": "blylana"
+            },
+            "authorAssociation": "NONE",
+            "additions": 17,
+            "deletions": 0,
+            "changedFiles": 1,
+            "diffStatus": "hashed",
+            "diffSizeBytes": 1279
+          },
+          "privateArchive": null
+        }
+      },
+      "bundle": null,
+      "extraSignatures": [],
+      "temporalAnchors": [],
+      "latestObservation": {
+        "checkedAt": "2026-12-20T16:15:23.449Z",
+        "upstreamStatus": "alive",
+        "upstreamDetail": "ok",
+        "goneDetectedAt": null,
+        "lastKnownRepoFullName": "nearaura/OnmyojiAutoScript"
+      }
+    },
+    {
+      "schema": "https://gitreceipt.dev/envelope/v0.1",
+      "recordId": "PR_kwDOVnTDvc8AAAABWkubXQ",
+      "revision": 1,
+      "canonicalization": "rfc8785",
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "github:pr:PR_kwDOVnTDvc8AAAABWkubXQ",
+            "digest": {
+              "sha256": "dbc37f955db4198b3bf147ba99da184df18ce98697a65458c753defeedba6d02",
+              "sha384": "aeb96c96a83bfce28be3176783397da2ec0a8bae7d7a408839f83a2ec8a5bced2cdd21d85cb5e85e9a0a57b7c6b3c635",
+              "sha3_256": "4c1d9eab031c6c707d62b21cd2cd7fce76bb041ce55b3b52277f74b8578890e6"
+            }
+          }
+        ],
+        "predicateType": "https://gitreceipt.dev/schemas/github-pr/v0.1",
+        "predicate": {
+          "capturedAt": "2026-12-20T16:15:23.449Z",
+          "captureMode": "backfill",
+          "collector": {
+            "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+            "workflowSha": "e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+            "apiOrigin": "https://api.github.com"
+          },
+          "contributor": {
+            "platform": "github",
+            "userId": 51493029,
+            "loginAtCapture": "Eiyuuzaki",
+            "accountType": "User"
+          },
+          "repository": {
+            "repoId": 1450492861,
+            "nodeId": "R_kgDOVnTDvQ",
+            "fullNameAtCapture": "nearaura/OnmyojiAutoScript",
+            "ownerId": 354159242,
+            "ownerType": "Organization",
+            "isExternal": true,
+            "isFork": false,
+            "createdAt": "2026-11-08T17:16:03Z",
+            "starsAtCapture": 739,
+            "primaryLanguage": "Python",
+            "licenseSpdx": "GPL-3.0"
+          },
+          "pullRequest": {
+            "nodeId": "PR_kwDOVnTDvc8AAAABWkubXQ",
+            "number": 89,
+            "title": "fix(server): 严格校验脚本参数",
+            "state": "MERGED",
+            "createdAt": "2026-12-13T21:15:52Z",
+            "mergedAt": "2026-12-14T15:57:43Z",
+            "closedAt": "2026-12-14T15:57:43Z",
+            "baseRefName": "dev",
+            "headCommitSha": "f3ac0594bf9085763b37f58ec7b1a1cd2a3c3d6a",
+            "mergeCommitSha": "81ea1eb245250816c4aac81283e05c3d340943bd",
+            "gitObjects": {
+              "mergeCommitTreeSha": "fd04f42b5b4f2a3b1b3c7e503e04b540e6eaef95",
+              "mergeCommitParentShas": [
+                "e3f79e12b62f815d0225f30abaf94337c05f6e87",
+                "f3ac0594bf9085763b37f58ec7b1a1cd2a3c3d6a"
+              ]
+            },
+            "mergedBy": {
+              "userId": 125455661,
+              "loginAtCapture": "blylana"
+            },
+            "authorAssociation": "NONE",
+            "additions": 20,
+            "deletions": 9,
+            "changedFiles": 1,
+            "diffStatus": "hashed",
+            "diffSizeBytes": 2706
+          },
+          "privateArchive": null
+        }
+      },
+      "bundle": null,
+      "extraSignatures": [],
+      "temporalAnchors": [],
+      "latestObservation": {
+        "checkedAt": "2026-12-20T16:15:23.449Z",
+        "upstreamStatus": "alive",
+        "upstreamDetail": "ok",
+        "goneDetectedAt": null,
+        "lastKnownRepoFullName": "nearaura/OnmyojiAutoScript"
+      }
+    },
+    {
+      "schema": "https://gitreceipt.dev/envelope/v0.1",
+      "recordId": "PR_kwDOVnTDvc8AAAABWkvqBA",
+      "revision": 1,
+      "canonicalization": "rfc8785",
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "github:pr:PR_kwDOVnTDvc8AAAABWkvqBA",
+            "digest": {
+              "sha256": "8dd50e6a2ddf5aecb2d1a8983e0255927185449056ac2640ad44c0da741eeaaf",
+              "sha384": "7c01521d4ab63bac140e5e6a49ef6bc3e9fbab5da076425910e934aee90962a9f0d541f6da7e9629787a7b0ed9adaf11",
+              "sha3_256": "4a2a8bfdaea88a0bce673c918da034744c32459e17ece7978bfc72fc78868e2e"
+            }
+          }
+        ],
+        "predicateType": "https://gitreceipt.dev/schemas/github-pr/v0.1",
+        "predicate": {
+          "capturedAt": "2026-12-20T16:15:23.449Z",
+          "captureMode": "backfill",
+          "collector": {
+            "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+            "workflowSha": "e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+            "apiOrigin": "https://api.github.com"
+          },
+          "contributor": {
+            "platform": "github",
+            "userId": 51493029,
+            "loginAtCapture": "Eiyuuzaki",
+            "accountType": "User"
+          },
+          "repository": {
+            "repoId": 1450492861,
+            "nodeId": "R_kgDOVnTDvQ",
+            "fullNameAtCapture": "nearaura/OnmyojiAutoScript",
+            "ownerId": 354159242,
+            "ownerType": "Organization",
+            "isExternal": true,
+            "isFork": false,
+            "createdAt": "2026-11-08T17:16:03Z",
+            "starsAtCapture": 739,
+            "primaryLanguage": "Python",
+            "licenseSpdx": "GPL-3.0"
+          },
+          "pullRequest": {
+            "nodeId": "PR_kwDOVnTDvc8AAAABWkvqBA",
+            "number": 90,
+            "title": "fix(config): 兼容 Pydantic v2 枚举 schema",
+            "state": "MERGED",
+            "createdAt": "2026-12-13T21:17:57Z",
+            "mergedAt": "2026-12-14T17:11:22Z",
+            "closedAt": "2026-12-14T17:11:22Z",
+            "baseRefName": "dev",
+            "headCommitSha": "e5233cc7c7e38e751913c348f38216739401ff20",
+            "mergeCommitSha": "91e25747d87c713af0c350311186ab1de2944236",
+            "gitObjects": {
+              "mergeCommitTreeSha": "d1add7d17b9be83091869acbaae955a2e8750567",
+              "mergeCommitParentShas": [
+                "81ea1eb245250816c4aac81283e05c3d340943bd",
+                "e5233cc7c7e38e751913c348f38216739401ff20"
+              ]
+            },
+            "mergedBy": {
+              "userId": 125455661,
+              "loginAtCapture": "blylana"
+            },
+            "authorAssociation": "NONE",
+            "additions": 5,
+            "deletions": 3,
+            "changedFiles": 1,
+            "diffStatus": "hashed",
+            "diffSizeBytes": 1072
+          },
+          "privateArchive": null
+        }
+      },
+      "bundle": null,
+      "extraSignatures": [],
+      "temporalAnchors": [],
+      "latestObservation": {
+        "checkedAt": "2026-12-20T16:15:23.449Z",
+        "upstreamStatus": "alive",
+        "upstreamDetail": "ok",
+        "goneDetectedAt": null,
+        "lastKnownRepoFullName": "nearaura/OnmyojiAutoScript"
+      }
+    },
+    {
+      "schema": "https://gitreceipt.dev/envelope/v0.1",
+      "recordId": "PR_kwDOVnTDvc8AAAABWkxE_Q",
+      "revision": 1,
+      "canonicalization": "rfc8785",
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "github:pr:PR_kwDOVnTDvc8AAAABWkxE_Q",
+            "digest": {
+              "sha256": "585c16489c1e954416a712159f4ad4c99a2bc0ec11f5ebea172d1e0c7fd9f1ac",
+              "sha384": "8e7891a8a90359465608082b8982911234d789361f821bf7e8e54600644aca0eeadcb02ed523a88f7cda4a1960533ebf",
+              "sha3_256": "4a77a783cc699f312ef9cd79b2e8597acd6c1b0c18a72a0709f7ea5728c66873"
+            }
+          }
+        ],
+        "predicateType": "https://gitreceipt.dev/schemas/github-pr/v0.1",
+        "predicate": {
+          "capturedAt": "2026-12-20T16:15:23.449Z",
+          "captureMode": "backfill",
+          "collector": {
+            "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+            "workflowSha": "e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+            "apiOrigin": "https://api.github.com"
+          },
+          "contributor": {
+            "platform": "github",
+            "userId": 51493029,
+            "loginAtCapture": "Eiyuuzaki",
+            "accountType": "User"
+          },
+          "repository": {
+            "repoId": 1450492861,
+            "nodeId": "R_kgDOVnTDvQ",
+            "fullNameAtCapture": "nearaura/OnmyojiAutoScript",
+            "ownerId": 354159242,
+            "ownerType": "Organization",
+            "isExternal": true,
+            "isFork": false,
+            "createdAt": "2026-11-08T17:16:03Z",
+            "starsAtCapture": 739,
+            "primaryLanguage": "Python",
+            "licenseSpdx": "GPL-3.0"
+          },
+          "pullRequest": {
+            "nodeId": "PR_kwDOVnTDvc8AAAABWkxE_Q",
+            "number": 91,
+            "title": "fix(script): 统一子进程日志为 UTF-8",
+            "state": "MERGED",
+            "createdAt": "2026-12-13T21:20:20Z",
+            "mergedAt": "2026-12-14T17:12:23Z",
+            "closedAt": "2026-12-14T17:12:23Z",
+            "baseRefName": "dev",
+            "headCommitSha": "29ce3afd3a9ae197796d19cac01aefbac3342bbb",
+            "mergeCommitSha": "a9732b93bc643705496fec3d7fbc354e5c6f8bc4",
+            "gitObjects": {
+              "mergeCommitTreeSha": "390869d754f6414f8a0a3a6ee25d7e10b0859148",
+              "mergeCommitParentShas": [
+                "91e25747d87c713af0c350311186ab1de2944236",
+                "29ce3afd3a9ae197796d19cac01aefbac3342bbb"
+              ]
+            },
+            "mergedBy": {
+              "userId": 125455661,
+              "loginAtCapture": "blylana"
+            },
+            "authorAssociation": "NONE",
+            "additions": 12,
+            "deletions": 0,
+            "changedFiles": 2,
+            "diffStatus": "hashed",
+            "diffSizeBytes": 1271
+          },
+          "privateArchive": null
+        }
+      },
+      "bundle": null,
+      "extraSignatures": [],
+      "temporalAnchors": [],
+      "latestObservation": {
+        "checkedAt": "2026-12-20T16:15:23.449Z",
+        "upstreamStatus": "alive",
+        "upstreamDetail": "ok",
+        "goneDetectedAt": null,
+        "lastKnownRepoFullName": "nearaura/OnmyojiAutoScript"
+      }
+    }
+  ],
+  "proofs": {
+    "heads": [
+      {
+        "headSeq": 1,
+        "headDigest": "c5b0e640dab9b7504b810b5cc45e7d562ab2ca1401b1ee47ecba380cd2edb742",
+        "otsBase64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIxbDmQNq5t1BLgQtcxF59ViqyyhQBse5H7Lo4DNLtt0L/8BA4YCtAT2Qboj3ywN9UWbj4CPAg1QtBmGjx0ta5qAAeV50TS8GGFCGy3j4DuYuRp51HqL8I8SArnfVbFCJQydsBR/RFK8hD8hQWrSr4zzsGDnGQgAq5xQjxBGsn/yHwCGBYJn/aXeznAIPf4w0u+QyOKShodHRwczovL2Zpbm5leS5jYWxlbmRhci5ldGVybml0eXdhbGwuY29t//AIZTWVCQwbhZsI8BCdx+ums79bBkKOFmeAIMesCPEgk0i1OdYKw92PrL8LAbUOKzPCG79gUyVObmpXmRPuZ7II8CDdSAQBHrkoZKjMADbJTcwHIfe9ry6EZf149HlZfrKh5QjwIChOZALylm0TXd05e0yXGCqOkFX2BnKY9+Tz17vXkyzACPEEayf/IvAIdwElNJzkoA8Ag9/jDS75DI4uLWh0dHBzOi8vYWxpY2UuYnRjLmNhbGVuZGFyLm9wZW50aW1lc3RhbXBzLm9yZ/AQn78eUDdQs1LMCQ8aGQgkeQjxIIVcFcVdRKaKgksplR0P+Ex20DEfoW+o2es4ddFQpF+TCPEgJRgn1/gp2mViE2bRXziuBPYD3sPeMhZszWjQj2paNP4I8QRrJ/8h8Ag8jSNhXmmwtACD3+MNLvkMjiMiaHR0cHM6Ly9idGMuY2FsZW5kYXIuY2F0YWxsYXh5LmNvbQ==",
+        "status": "pending",
+        "bitcoinBlockHeight": null
+      }
+    ],
+    "headers": []
+  },
+  "receipts": [
+    {
+      "schema": "https://gitreceipt.dev/origin-receipt/v0.2",
+      "recordId": "PR_kwDOVnTDvc8AAAABWj06yw",
+      "commitSha": "e3f79e12b62f815d0225f30abaf94337c05f6e87",
+      "payload": "tree 19cdcea3ddd700a3cdbdaac3caf280cd7d469588\nparent ba9fb8d4fb0affa7c91e8e69774060a0d642b9e7\nparent 4f4e820407c4e5e167d591f7750304a439cefa98\nauthor blylana <125455661+blylana@users.noreply.github.com> 1797263793 +0800\ncommitter GitHub <noreply@github.com> 1797263793 +0800\n\nMerge pull request #88 from Eiyuuzaki/fix/adb-auto-recover-upstream\n\nfix: ADB 服务拒绝连接时自动启动",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrIBGxCRC1aQ7uu5UhlAAAn24QAK72p5zQqz5U2RAtNYp/7Tkc\nbJtY4tm4tSlSmW7ZL4+HtTDvTJ69OUedQVGszdk4soKArObvpetH36i31mnkkJrg\nB2k4x5C6af2Uq/z1+FydU4SgnEE9lGFcej9e6al5xlZysPreHH1ApfQ5gUV4LFke\njXIb47H4zjXaOWFywIhz9vIqteDk/Th1sSaC7B/I35hxu7rbyKCmNXaO2LbTP9Zp\nyXBvzRLWtL6KT5YwuqHcdyIp6AuHykKqmcBt+HSqyWCIwUE/sT5UZBgfQq4Dz7P6\nTOKNoxCdE6Qocg7+wIF59GmtEMd7Lipb3kDSqOyjvX4OJaA4b/VO+EUrYHZuv5uh\nvvEh+SKy8WRwBYGF26AOqVYKQTlEupmHtaoEC2ujtIFITL1nazGOA1aHp9KpO8aJ\nyO51WEEU0mjYKThEOHqb8kIB0s/QFw3gWGCht+lww5nfevPrNq9mMx9xI+aNzAuC\n7JbX+4Cmo22qDar8YUgeRhgEqPai0rOroNM2Aw95We5qIHFnEnD8mednyX+hcxWa\n3LYi0zwt4WumTPnkkoPdmJzWo4APr23+4xhk9rC3ve7ThrIJMIXpy1Y92N2RXlxm\nNm+hFBampwhyC4S5cliGNjsgPdYrrEVAHghuD0khY2bYVqB38J+BCQDhtzpSTkeI\nT9tInbfV/sE21dA/rBCq\n=a0IN\n-----END PGP SIGNATURE-----\n"
+    },
+    {
+      "schema": "https://gitreceipt.dev/origin-receipt/v0.2",
+      "recordId": "PR_kwDOVnTDvc8AAAABWkubXQ",
+      "commitSha": "81ea1eb245250816c4aac81283e05c3d340943bd",
+      "payload": "tree fd04f42b5b4f2a3b1b3c7e503e04b540e6eaef95\nparent e3f79e12b62f815d0225f30abaf94337c05f6e87\nparent f3ac0594bf9085763b37f58ec7b1a1cd2a3c3d6a\nauthor blylana <125455661+blylana@users.noreply.github.com> 1797263862 +0800\ncommitter GitHub <noreply@github.com> 1797263862 +0800\n\nMerge pull request #89 from Eiyuuzaki/fix/strict-script-args\n\nfix(server): 严格校验脚本参数",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrIBH2CRC1aQ7uu5UhlAAAksIQAF4GRZBAYCxweYfM2SdhWFXq\nM9/ThcLd/FGH551qskFbep01KpZ5nTF1BLGncY02Zco1rOINLt09hVNgto6Xrv0n\nGM/vAxbTRuNL3/2YKKFpoPz5Oog5PXyA8WbnHGfqljdsTGyWgsFwK7lJOe1N7e6B\nOoOcSTUoputdXOihBsYYQwya5NUiHsttwq+/L87LsWnWhzTylR65nz3+bAwZMlLj\ndtwI1TZL+FRauJLaRsVZhNOv8MZTOheBudeEpMN2ONN+zUSNSijfMNYcT3jG48wB\nH77g9HvVLeYrfET3YOCTJMInMAfGReBPO3QKJ8AGF9DIZ+/0xXN39CXGgfKqA85v\nTos+w/4A7Z79ZS2Bl9ipBpIzWOq2edTJDdNcIzrQiU4myahdlv2JWhfWHjR2G02f\n1plJbLS6vdZDMVxSiv45y/82gJhGvkhVvxpix04JAUYahWIE/Tx3pG+XdcCS2iu+\nTfJO6S3/IN4c0473sNzaHfE2O+qge1PEQ/nyMLn2n1wIizOZLLRf88foQTEqBSB9\n6H8pWq8PuORLbvvWNh5L0n+UHG0ypAKHu7N+uJHEQmfoJqRVJJUfnEjBdUAxwakK\nudgyKKoWP+XmTWsJ/cEI4TYX2kmnx1SU+wmdEdJOm+H783WuaALOKVIz06vM/MSn\n6W2QOXe41+k3m/+vLX3j\n=kF/W\n-----END PGP SIGNATURE-----\n"
+    },
+    {
+      "schema": "https://gitreceipt.dev/origin-receipt/v0.2",
+      "recordId": "PR_kwDOVnTDvc8AAAABWkvqBA",
+      "commitSha": "91e25747d87c713af0c350311186ab1de2944236",
+      "payload": "tree d1add7d17b9be83091869acbaae955a2e8750567\nparent 81ea1eb245250816c4aac81283e05c3d340943bd\nparent e5233cc7c7e38e751913c348f38216739401ff20\nauthor blylana <125455661+blylana@users.noreply.github.com> 1797268281 +0800\ncommitter GitHub <noreply@github.com> 1797268281 +0800\n\nMerge pull request #90 from Eiyuuzaki/fix/pydantic-enum-schema\n\nfix(config): 兼容 Pydantic v2 枚举 schema",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrICM5CRC1aQ7uu5UhlAAAzXoQACXBubQfwUlSb8p7Iappbm/q\nL41bahSB6FR3Q/C1vG3HG4nW9L/mNAzuZf7oaaDvD8un7/XDRuJdJtZdnB91rrcE\nw/6YmynNPHcuqYr9O/blkGRqg0ebe81wQ3sDnyt6YtiEBmSy2fD/H6aT+SPciOOo\n8mxDxHlKrsH6uaMYm3ywUg7EWE1o6l7FlmSaoPPqDY30TFmychNtlAvJU5wxooZc\nRF9oyATdr3Us4ndhqg2K33Yqiw3hsgPGkYWLMv7Jam7G16hn4kZRqX5nYv9RXfjf\nJP4+Gvx2uv0NmrHGtQAuLtzUThW4rFfRxila5jyACr9wQNcVNVO+m9qyJhmevPhG\nwORDVY4OnphAES48vf9zjiSUFiJr8p9PASn+C0j3iw5rHFpu1XJhH5WWqXCXhMsq\nR3pXhM6FfrIt7MGE3wuUxASVgWxzOgggtxTddUb1SF1NgAviAeyfFLbh/A14Fb57\nYgLhu8uwZUEkAin4HjoXbgt9PKlS2PT4dpDLFO7ymWXY203ug2XwjDKh+SUOh/XF\nAoYLps0cnu7JxB6mPEtX6A8wmgsMJnMKBLqt/2yhrvkJmjz7f/oErdQ/0dWGwQab\nEGM0bAOyL1c/FXmsgK229s8tehPlzeEEYcdPBK8iaZwgXpqd8/VllFU1pCDjCz7k\n6caIR3pGjAiNGY5qrU3Q\n=/uo/\n-----END PGP SIGNATURE-----\n"
+    },
+    {
+      "schema": "https://gitreceipt.dev/origin-receipt/v0.2",
+      "recordId": "PR_kwDOVnTDvc8AAAABWkxE_Q",
+      "commitSha": "a9732b93bc643705496fec3d7fbc354e5c6f8bc4",
+      "payload": "tree 390869d754f6414f8a0a3a6ee25d7e10b0859148\nparent 91e25747d87c713af0c350311186ab1de2944236\nparent 29ce3afd3a9ae197796d19cac01aefbac3342bbb\nauthor blylana <125455661+blylana@users.noreply.github.com> 1797268342 +0800\ncommitter GitHub <noreply@github.com> 1797268342 +0800\n\nMerge pull request #91 from Eiyuuzaki/fix/utf8-script-logs\n\nfix(script): 统一子进程日志为 UTF-8",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrICN2CRC1aQ7uu5UhlAAApqoQAENixzS+Y/tzCVR2bPr3E+NG\niUHwmqYCPB1zEDk89GSG5uOrYwtAuAbHcrUEKR/k5q3Ut0c8je81ClbJbPAEfF0a\nJqUIFfLrnC0i8tJFLRYbQivL+WJG1XTbp1Fvg4Z5sV5UrNJrZMWMbAfdAfwPq4kh\nmC50GESI7yU97rT97116Zx19PEnQpGsh/4BfUnlINSXoFssM/Jdhg8AP8bcmpBzu\nkfbyj/dsoC6VuSZVs3e30s3wOw3NjgWgEt0p5+u9171CDzwgj/XGpEhhAbie98o+\nKlBKfyH2rXZJ2Sn8B6mCtpNYWzA4vlOxVuV81HDiMFDRCHPh1/bW+Euylus6ch0F\nV17CNY+zcX+SLQf4dzoF3XFHkkqOk3mQQnUcnz9XIVOear9yKdzHGZIliUw/mnJM\nak78FV+aw+GetJ2WKkSvG6NIZCOakqXYNzBqs2yAsR4EqfwsHvSVsBGWyZNt3vAD\nB0dZwBlMnHqMO4KuYJ+UVKtxFE/Zk0uB+SeWkxFeckC+0e+9kdxtEBeu0Gh2sfhr\nilCj47ISH4zL/66fLyQ0zUQKbl6z0DdTtMuFKPbPxWVg/FpH1JP4e5yntgZTj7eN\nIu3d5vZaHGcnhv28/a4eM4iy1u03QU48miQCG2Ga+lyGQSJ0flNTG+fOC4defMOT\n/yoVwCGI1KTNTBFSgmSj\n=M8RV\n-----END PGP SIGNATURE-----\n"
+    }
+  ]
+}

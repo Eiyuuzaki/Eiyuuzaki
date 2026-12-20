@@ -1,0 +1,7 @@
+{
+  "schema": "https://gitreceipt.dev/origin-receipt/v0.2",
+  "recordId": "PR_kwDOVnTDvc8AAAABWkxE_Q",
+  "commitSha": "a9732b93bc643705496fec3d7fbc354e5c6f8bc4",
+  "payload": "tree 390869d754f6414f8a0a3a6ee25d7e10b0859148\nparent 91e25747d87c713af0c350311186ab1de2944236\nparent 29ce3afd3a9ae197796d19cac01aefbac3342bbb\nauthor blylana <125455661+blylana@users.noreply.github.com> 1797268342 +0800\ncommitter GitHub <noreply@github.com> 1797268342 +0800\n\nMerge pull request #91 from Eiyuuzaki/fix/utf8-script-logs\n\nfix(script): 统一子进程日志为 UTF-8",
+  "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrICN2CRC1aQ7uu5UhlAAApqoQAENixzS+Y/tzCVR2bPr3E+NG\niUHwmqYCPB1zEDk89GSG5uOrYwtAuAbHcrUEKR/k5q3Ut0c8je81ClbJbPAEfF0a\nJqUIFfLrnC0i8tJFLRYbQivL+WJG1XTbp1Fvg4Z5sV5UrNJrZMWMbAfdAfwPq4kh\nmC50GESI7yU97rT97116Zx19PEnQpGsh/4BfUnlINSXoFssM/Jdhg8AP8bcmpBzu\nkfbyj/dsoC6VuSZVs3e30s3wOw3NjgWgEt0p5+u9171CDzwgj/XGpEhhAbie98o+\nKlBKfyH2rXZJ2Sn8B6mCtpNYWzA4vlOxVuV81HDiMFDRCHPh1/bW+Euylus6ch0F\nV17CNY+zcX+SLQf4dzoF3XFHkkqOk3mQQnUcnz9XIVOear9yKdzHGZIliUw/mnJM\nak78FV+aw+GetJ2WKkSvG6NIZCOakqXYNzBqs2yAsR4EqfwsHvSVsBGWyZNt3vAD\nB0dZwBlMnHqMO4KuYJ+UVKtxFE/Zk0uB+SeWkxFeckC+0e+9kdxtEBeu0Gh2sfhr\nilCj47ISH4zL/66fLyQ0zUQKbl6z0DdTtMuFKPbPxWVg/FpH1JP4e5yntgZTj7eN\nIu3d5vZaHGcnhv28/a4eM4iy1u03QU48miQCG2Ga+lyGQSJ0flNTG+fOC4defMOT\n/yoVwCGI1KTNTBFSgmSj\n=M8RV\n-----END PGP SIGNATURE-----\n"
+}

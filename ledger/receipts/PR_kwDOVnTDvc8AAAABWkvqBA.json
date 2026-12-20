@@ -1,0 +1,7 @@
+{
+  "schema": "https://gitreceipt.dev/origin-receipt/v0.2",
+  "recordId": "PR_kwDOVnTDvc8AAAABWkvqBA",
+  "commitSha": "91e25747d87c713af0c350311186ab1de2944236",
+  "payload": "tree d1add7d17b9be83091869acbaae955a2e8750567\nparent 81ea1eb245250816c4aac81283e05c3d340943bd\nparent e5233cc7c7e38e751913c348f38216739401ff20\nauthor blylana <125455661+blylana@users.noreply.github.com> 1797268281 +0800\ncommitter GitHub <noreply@github.com> 1797268281 +0800\n\nMerge pull request #90 from Eiyuuzaki/fix/pydantic-enum-schema\n\nfix(config): 兼容 Pydantic v2 枚举 schema",
+  "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrICM5CRC1aQ7uu5UhlAAAzXoQACXBubQfwUlSb8p7Iappbm/q\nL41bahSB6FR3Q/C1vG3HG4nW9L/mNAzuZf7oaaDvD8un7/XDRuJdJtZdnB91rrcE\nw/6YmynNPHcuqYr9O/blkGRqg0ebe81wQ3sDnyt6YtiEBmSy2fD/H6aT+SPciOOo\n8mxDxHlKrsH6uaMYm3ywUg7EWE1o6l7FlmSaoPPqDY30TFmychNtlAvJU5wxooZc\nRF9oyATdr3Us4ndhqg2K33Yqiw3hsgPGkYWLMv7Jam7G16hn4kZRqX5nYv9RXfjf\nJP4+Gvx2uv0NmrHGtQAuLtzUThW4rFfRxila5jyACr9wQNcVNVO+m9qyJhmevPhG\nwORDVY4OnphAES48vf9zjiSUFiJr8p9PASn+C0j3iw5rHFpu1XJhH5WWqXCXhMsq\nR3pXhM6FfrIt7MGE3wuUxASVgWxzOgggtxTddUb1SF1NgAviAeyfFLbh/A14Fb57\nYgLhu8uwZUEkAin4HjoXbgt9PKlS2PT4dpDLFO7ymWXY203ug2XwjDKh+SUOh/XF\nAoYLps0cnu7JxB6mPEtX6A8wmgsMJnMKBLqt/2yhrvkJmjz7f/oErdQ/0dWGwQab\nEGM0bAOyL1c/FXmsgK229s8tehPlzeEEYcdPBK8iaZwgXpqd8/VllFU1pCDjCz7k\n6caIR3pGjAiNGY5qrU3Q\n=/uo/\n-----END PGP SIGNATURE-----\n"
+}

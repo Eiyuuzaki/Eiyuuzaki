@@ -1,0 +1,7 @@
+{
+  "schema": "https://gitreceipt.dev/origin-receipt/v0.2",
+  "recordId": "PR_kwDOVnTDvc8AAAABWkubXQ",
+  "commitSha": "81ea1eb245250816c4aac81283e05c3d340943bd",
+  "payload": "tree fd04f42b5b4f2a3b1b3c7e503e04b540e6eaef95\nparent e3f79e12b62f815d0225f30abaf94337c05f6e87\nparent f3ac0594bf9085763b37f58ec7b1a1cd2a3c3d6a\nauthor blylana <125455661+blylana@users.noreply.github.com> 1797263862 +0800\ncommitter GitHub <noreply@github.com> 1797263862 +0800\n\nMerge pull request #89 from Eiyuuzaki/fix/strict-script-args\n\nfix(server): 严格校验脚本参数",
+  "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrIBH2CRC1aQ7uu5UhlAAAksIQAF4GRZBAYCxweYfM2SdhWFXq\nM9/ThcLd/FGH551qskFbep01KpZ5nTF1BLGncY02Zco1rOINLt09hVNgto6Xrv0n\nGM/vAxbTRuNL3/2YKKFpoPz5Oog5PXyA8WbnHGfqljdsTGyWgsFwK7lJOe1N7e6B\nOoOcSTUoputdXOihBsYYQwya5NUiHsttwq+/L87LsWnWhzTylR65nz3+bAwZMlLj\ndtwI1TZL+FRauJLaRsVZhNOv8MZTOheBudeEpMN2ONN+zUSNSijfMNYcT3jG48wB\nH77g9HvVLeYrfET3YOCTJMInMAfGReBPO3QKJ8AGF9DIZ+/0xXN39CXGgfKqA85v\nTos+w/4A7Z79ZS2Bl9ipBpIzWOq2edTJDdNcIzrQiU4myahdlv2JWhfWHjR2G02f\n1plJbLS6vdZDMVxSiv45y/82gJhGvkhVvxpix04JAUYahWIE/Tx3pG+XdcCS2iu+\nTfJO6S3/IN4c0473sNzaHfE2O+qge1PEQ/nyMLn2n1wIizOZLLRf88foQTEqBSB9\n6H8pWq8PuORLbvvWNh5L0n+UHG0ypAKHu7N+uJHEQmfoJqRVJJUfnEjBdUAxwakK\nudgyKKoWP+XmTWsJ/cEI4TYX2kmnx1SU+wmdEdJOm+H783WuaALOKVIz06vM/MSn\n6W2QOXe41+k3m/+vLX3j\n=kF/W\n-----END PGP SIGNATURE-----\n"
+}

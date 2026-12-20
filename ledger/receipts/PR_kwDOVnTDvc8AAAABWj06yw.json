@@ -1,0 +1,7 @@
+{
+  "schema": "https://gitreceipt.dev/origin-receipt/v0.2",
+  "recordId": "PR_kwDOVnTDvc8AAAABWj06yw",
+  "commitSha": "e3f79e12b62f815d0225f30abaf94337c05f6e87",
+  "payload": "tree 19cdcea3ddd700a3cdbdaac3caf280cd7d469588\nparent ba9fb8d4fb0affa7c91e8e69774060a0d642b9e7\nparent 4f4e820407c4e5e167d591f7750304a439cefa98\nauthor blylana <125455661+blylana@users.noreply.github.com> 1797263793 +0800\ncommitter GitHub <noreply@github.com> 1797263793 +0800\n\nMerge pull request #88 from Eiyuuzaki/fix/adb-auto-recover-upstream\n\nfix: ADB 服务拒绝连接时自动启动",
+  "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrIBGxCRC1aQ7uu5UhlAAAn24QAK72p5zQqz5U2RAtNYp/7Tkc\nbJtY4tm4tSlSmW7ZL4+HtTDvTJ69OUedQVGszdk4soKArObvpetH36i31mnkkJrg\nB2k4x5C6af2Uq/z1+FydU4SgnEE9lGFcej9e6al5xlZysPreHH1ApfQ5gUV4LFke\njXIb47H4zjXaOWFywIhz9vIqteDk/Th1sSaC7B/I35hxu7rbyKCmNXaO2LbTP9Zp\nyXBvzRLWtL6KT5YwuqHcdyIp6AuHykKqmcBt+HSqyWCIwUE/sT5UZBgfQq4Dz7P6\nTOKNoxCdE6Qocg7+wIF59GmtEMd7Lipb3kDSqOyjvX4OJaA4b/VO+EUrYHZuv5uh\nvvEh+SKy8WRwBYGF26AOqVYKQTlEupmHtaoEC2ujtIFITL1nazGOA1aHp9KpO8aJ\nyO51WEEU0mjYKThEOHqb8kIB0s/QFw3gWGCht+lww5nfevPrNq9mMx9xI+aNzAuC\n7JbX+4Cmo22qDar8YUgeRhgEqPai0rOroNM2Aw95We5qIHFnEnD8mednyX+hcxWa\n3LYi0zwt4WumTPnkkoPdmJzWo4APr23+4xhk9rC3ve7ThrIJMIXpy1Y92N2RXlxm\nNm+hFBampwhyC4S5cliGNjsgPdYrrEVAHghuD0khY2bYVqB38J+BCQDhtzpSTkeI\nT9tInbfV/sE21dA/rBCq\n=a0IN\n-----END PGP SIGNATURE-----\n"
+}

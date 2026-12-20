@@ -1,0 +1,88 @@
+{
+  "schema": "https://gitreceipt.dev/envelope/v0.1",
+  "recordId": "PR_kwDOVnTDvc8AAAABWkvqBA",
+  "revision": 1,
+  "canonicalization": "rfc8785",
+  "statement": {
+    "_type": "https://in-toto.io/Statement/v1",
+    "subject": [
+      {
+        "name": "github:pr:PR_kwDOVnTDvc8AAAABWkvqBA",
+        "digest": {
+          "sha256": "8dd50e6a2ddf5aecb2d1a8983e0255927185449056ac2640ad44c0da741eeaaf",
+          "sha384": "7c01521d4ab63bac140e5e6a49ef6bc3e9fbab5da076425910e934aee90962a9f0d541f6da7e9629787a7b0ed9adaf11",
+          "sha3_256": "4a2a8bfdaea88a0bce673c918da034744c32459e17ece7978bfc72fc78868e2e"
+        }
+      }
+    ],
+    "predicateType": "https://gitreceipt.dev/schemas/github-pr/v0.1",
+    "predicate": {
+      "capturedAt": "2026-12-20T16:15:23.449Z",
+      "captureMode": "backfill",
+      "collector": {
+        "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+        "workflowSha": "e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+        "apiOrigin": "https://api.github.com"
+      },
+      "contributor": {
+        "platform": "github",
+        "userId": 51493029,
+        "loginAtCapture": "Eiyuuzaki",
+        "accountType": "User"
+      },
+      "repository": {
+        "repoId": 1450492861,
+        "nodeId": "R_kgDOVnTDvQ",
+        "fullNameAtCapture": "nearaura/OnmyojiAutoScript",
+        "ownerId": 354159242,
+        "ownerType": "Organization",
+        "isExternal": true,
+        "isFork": false,
+        "createdAt": "2026-11-08T17:16:03Z",
+        "starsAtCapture": 739,
+        "primaryLanguage": "Python",
+        "licenseSpdx": "GPL-3.0"
+      },
+      "pullRequest": {
+        "nodeId": "PR_kwDOVnTDvc8AAAABWkvqBA",
+        "number": 90,
+        "title": "fix(config): 兼容 Pydantic v2 枚举 schema",
+        "state": "MERGED",
+        "createdAt": "2026-12-13T21:17:57Z",
+        "mergedAt": "2026-12-14T17:11:22Z",
+        "closedAt": "2026-12-14T17:11:22Z",
+        "baseRefName": "dev",
+        "headCommitSha": "e5233cc7c7e38e751913c348f38216739401ff20",
+        "mergeCommitSha": "91e25747d87c713af0c350311186ab1de2944236",
+        "gitObjects": {
+          "mergeCommitTreeSha": "d1add7d17b9be83091869acbaae955a2e8750567",
+          "mergeCommitParentShas": [
+            "81ea1eb245250816c4aac81283e05c3d340943bd",
+            "e5233cc7c7e38e751913c348f38216739401ff20"
+          ]
+        },
+        "mergedBy": {
+          "userId": 125455661,
+          "loginAtCapture": "blylana"
+        },
+        "authorAssociation": "NONE",
+        "additions": 5,
+        "deletions": 3,
+        "changedFiles": 1,
+        "diffStatus": "hashed",
+        "diffSizeBytes": 1072
+      },
+      "privateArchive": null
+    }
+  },
+  "bundle": null,
+  "extraSignatures": [],
+  "temporalAnchors": [],
+  "latestObservation": {
+    "checkedAt": "2026-12-20T16:15:23.449Z",
+    "upstreamStatus": "alive",
+    "upstreamDetail": "ok",
+    "goneDetectedAt": null,
+    "lastKnownRepoFullName": "nearaura/OnmyojiAutoScript"
+  }
+}

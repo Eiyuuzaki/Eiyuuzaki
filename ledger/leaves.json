@@ -1,0 +1,22 @@
+{
+  "schema": "https://gitreceipt.dev/leaves/v0.1",
+  "hashAlgorithm": "sha256",
+  "leaves": [
+    {
+      "recordId": "PR_kwDOVnTDvc8AAAABWj06yw",
+      "leafDigest": "61e9fdb8e2a90a64e9de602c907957fae4691f8e923ccd6cc4b56922150ca2d8"
+    },
+    {
+      "recordId": "PR_kwDOVnTDvc8AAAABWkubXQ",
+      "leafDigest": "2fa259c1440c7e3ab622d425a281242eac6b401440f1a1a962d45cfb86b28829"
+    },
+    {
+      "recordId": "PR_kwDOVnTDvc8AAAABWkvqBA",
+      "leafDigest": "41a023a6d2ab15cc8078daf13ab1aa5ccf88419a00ec61fd3a6c361e24f27fbd"
+    },
+    {
+      "recordId": "PR_kwDOVnTDvc8AAAABWkxE_Q",
+      "leafDigest": "658757d7a2937508cb97e77b1ca6b47eb72c51c6cac91b9687f7d5c5594f79d2"
+    }
+  ]
+}
